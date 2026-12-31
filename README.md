@@ -174,6 +174,3 @@ AI-Marine-Waste-Monitoring/
 
 ## 十二、專案狀態
 
-🚧 Planning — 專案規劃中
-
-目前已完成專題構想與資料庫設計規劃，尚未進行正式程式開發及 AI 模型驗證。
