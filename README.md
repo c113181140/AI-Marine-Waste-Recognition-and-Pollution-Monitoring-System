@@ -167,3 +167,4 @@ AI-Marine-Waste-Monitoring/
 
 ## 十二、專案狀態
 
+<img width="1121" height="888" alt="image" src="https://github.com/user-attachments/assets/825044bb-04ff-4cb4-bac9-7ba3ffedee1b" />
