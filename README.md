@@ -168,3 +168,12 @@ AI-Marine-Waste-Monitoring/
 ## 十二、專案狀態
 
 <img width="1121" height="888" alt="image" src="https://github.com/user-attachments/assets/825044bb-04ff-4cb4-bac9-7ba3ffedee1b" />
+<img width="1858" height="927" alt="image" src="https://github.com/user-attachments/assets/024a675c-95dc-4488-9690-bf71115294aa" />
+<img width="771" height="553" alt="image" src="https://github.com/user-attachments/assets/799cc189-40cd-44e7-9744-812f8c897cab" />
+<img width="748" height="398" alt="image" src="https://github.com/user-attachments/assets/4cad11e7-53d4-44ff-8da4-3b61224c3efe" />
+<img width="758" height="351" alt="image" src="https://github.com/user-attachments/assets/b46210b9-b05e-4e6a-8447-1e6d4964d4ea" />
+<img width="1863" height="912" alt="image" src="https://github.com/user-attachments/assets/6a5e8e8f-ea82-4ccf-8110-01ceaf5172a3" />
+<img width="1304" height="814" alt="image" src="https://github.com/user-attachments/assets/4bf36e15-8071-4f2f-954c-22224a0adec4" />
+<img width="1592" height="364" alt="image" src="https://github.com/user-attachments/assets/4041bbc9-92c3-41cd-8f02-c832cf754cc7" />
+
+
