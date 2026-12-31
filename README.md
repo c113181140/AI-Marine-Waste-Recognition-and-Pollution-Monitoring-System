@@ -183,7 +183,10 @@ AI-Marine-Waste-Monitoring/
 <img width="1592" height="364" alt="image" src="https://github.com/user-attachments/assets/4041bbc9-92c3-41cd-8f02-c832cf754cc7" />
 
 
-Uploading 錄製內容 2026-12-31 112514.mp4…
+錄製內容 2026-12-31 112514.mp4…
+
+
+
 
 
 
