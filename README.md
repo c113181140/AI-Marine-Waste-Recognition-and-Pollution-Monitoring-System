@@ -1,4 +1,3 @@
-# AI-Marine-Waste-Recognition-and-Pollution-Monitoring-System
 # 🌊 AI 海洋垃圾辨識與污染監測系統
 
 **AI Marine Waste Recognition and Pollution Monitoring System**
